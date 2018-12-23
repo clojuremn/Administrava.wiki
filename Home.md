@@ -3,6 +3,6 @@ Welcome to the Administrava wiki!
 
 Table of Contents:
 - Home
-- Talk Ideas
+- [Talk Ideas](/Talks)
 - Presentations
 - Website
